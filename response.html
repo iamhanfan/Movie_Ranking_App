@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Submitted | MovieRank 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background-color:#fbf3dc;background-image:radial-gradient(rgba(21,19,26,.075) 1.1px,transparent 1.5px),radial-gradient(rgba(228,71,59,.16) 1.6px,transparent 2px),radial-gradient(rgba(47,111,214,.14) 1.6px,transparent 2px);background-size:11px 11px,22px 22px,22px 22px;background-position:0 0,0 0,11px 11px;background-attachment:fixed;color:#15131a;font:16px/1.5 'Comic Neue','Comic Sans MS',system-ui,sans-serif;min-height:100vh;display:flex;justify-content:center;align-items:center;text-align:center}
+.card{width:90%;max-width:420px;background:#fffaf0;border:3px solid #15131a;border-radius:14px;padding:44px 32px;box-shadow:8px 8px 0 #15131a}
+.tick{width:56px;height:56px;border-radius:50%;border:3px solid #15131a;background:#ffc933;box-shadow:3px 3px 0 #15131a;display:grid;place-items:center;margin:0 auto 18px;font-size:26px;font-weight:700}
+h1{font-family:'Bangers',Impact,sans-serif;font-weight:400;font-size:44px;letter-spacing:.06em;margin-bottom:8px;color:#ffc933;-webkit-text-stroke:2px #15131a;paint-order:stroke fill;text-shadow:4px 4px 0 #15131a}
+p{color:#5b5668;font-weight:700}
+a{display:inline-block;margin-top:26px;padding:11px 26px;border:2px solid #15131a;box-shadow:3px 3px 0 #15131a;border-radius:8px;color:#15131a;background:#fff;text-decoration:none;font-weight:700}
+a:hover{background:#ffc933}
+</style></head><body>
+<div class="card"><div class="tick">&#10003;</div><h1>Rankings sent</h1><p id="msg">Your Top 10 has been delivered.</p><a href="index.html">Submit another</a></div>
+<script>
+const name=localStorage.getItem('movieRankerName')||'User';
+document.getElementById('msg').textContent=`Thank you, ${name}! Your rankings have been delivered to iamhanfan.`;
+</script></body></html>

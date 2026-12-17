@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>MovieRank 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background-color:#fbf3dc;background-image:radial-gradient(rgba(21,19,26,.075) 1.1px,transparent 1.5px),radial-gradient(rgba(228,71,59,.16) 1.6px,transparent 2px),radial-gradient(rgba(47,111,214,.14) 1.6px,transparent 2px);background-size:11px 11px,22px 22px,22px 22px;background-position:0 0,0 0,11px 11px;background-attachment:fixed;color:#15131a;font:16px/1.4 'Comic Neue','Comic Sans MS',system-ui,sans-serif;min-height:100vh;display:flex;justify-content:center;align-items:center}
+.card{width:90%;max-width:400px;background:#fffaf0;border:3px solid #15131a;border-radius:14px;padding:40px 34px;box-shadow:8px 8px 0 #15131a}
+.eyebrow{display:inline-block;background:#e4473b;color:#fff;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:3px 10px;border:2px solid #15131a;border-radius:6px;box-shadow:2px 2px 0 #15131a}
+h1{font-family:'Bangers',Impact,sans-serif;font-weight:400;font-size:56px;letter-spacing:.06em;margin:14px 0 4px;color:#ffc933;-webkit-text-stroke:2px #15131a;paint-order:stroke fill;text-shadow:4px 4px 0 #15131a}
+p{color:#5b5668;font-weight:700;margin-bottom:24px}
+input{width:100%;padding:13px 15px;background:#fff;border:2px solid #15131a;box-shadow:3px 3px 0 #15131a;border-radius:8px;color:#15131a;font:inherit;font-weight:700;outline:none}
+input:focus{background:#fff7d6}
+.err{color:#e4473b;font-weight:700;font-size:14px;margin-top:10px;display:none}
+button{margin-top:20px;width:100%;padding:13px;border:2px solid #15131a;box-shadow:4px 4px 0 #15131a;border-radius:8px;background:#ffc933;color:#15131a;font:inherit;font-weight:700;font-size:17px;cursor:pointer;transition:.1s}
+button:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 #15131a}button:active{transform:translate(3px,3px);box-shadow:none}
+</style></head><body>
+<div class="card"><span class="eyebrow">MovieRank 2026</span><h1>Welcome</h1><p>Rank the best of Tamil Cinema 2026.</p>
+<input type="text" id="userName" placeholder="Your name" autocomplete="off" maxlength="40">
+<div class="err" id="error">Please enter your name to continue.</div>
+<button onclick="checkName()">Continue</button></div>
+<script>
+const inp=document.getElementById('userName');
+inp.addEventListener('keydown',e=>{if(e.key==='Enter')checkName()});
+try{const n=localStorage.getItem('movieRankerName');if(n)inp.value=n}catch(e){}
+function checkName(){const name=inp.value.trim();if(!name){document.getElementById('error').style.display='block';inp.focus();return}localStorage.setItem('movieRankerName',name);location.href='main.html'}
+</script></body></html>
